@@ -22,7 +22,7 @@ const ROLE_PERMISSIONS_FALLBACK: Record<string, string[]> = {
     'returns:read', 'returns:create', 'returns:approve',
     'alerts:read',
     'requests:read', 'requests:respond',
-    'safety:read', 'safety:create', 'safety:verify',
+    'safety:read', 'safety:create', 'safety:verify', 'safety:action',
     'reports:read'
   ],
   STAFF: [
@@ -43,13 +43,14 @@ const ROLE_PERMISSIONS_FALLBACK: Record<string, string[]> = {
     'users:read',
     'catalog:read',
     'inventory:read',
-    'grn:read', 'grn:verify', 'suppliers:read', 'po:read',
+    'grn:read', 'grn:verify', 'grn:confirm', 'suppliers:read', 'po:read',
     'sales:read',
     'returns:read',
     'alerts:read',
     'requests:read',
     'safety:read',
     'safety:verify',
+    'safety:action',
     'reports:read'
   ]
 };

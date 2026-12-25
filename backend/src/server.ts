@@ -25,6 +25,7 @@ import medicineRoutes from './routes/medicineRoutes';
 import batchRoutes from './routes/batchRoutes';
 
 import salesRoutes from './routes/salesRoutes';
+import returnsRoutes from './routes/returnsRoutes';
 
 import {
   authenticate,
@@ -79,6 +80,7 @@ app.get('/api/health', (req, res) => {
   app.use('/api/v1/auth', authRoutes);
 app.use('/api/v1/pharmacies', pharmacyRoutes);
 app.use('/api/v1/settings', settingsRoutes);
+app.use('/api/v1/pharmacies/:pharmacyId/settings', settingsRoutes);
 app.use('/api/v1/users', userRoutes);
 
 
@@ -120,6 +122,11 @@ app.use(
 app.use(
   "/api/v1/pharmacies/:pharmacyId/sales",
   salesRoutes
+);
+
+app.use(
+  "/api/v1/pharmacies/:pharmacyId/returns",
+  returnsRoutes
 );
 
 
